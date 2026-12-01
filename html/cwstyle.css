@@ -1,0 +1,159 @@
+#cardModal{
+    background-color: white;
+    width: 30vw;
+    height: 70vh;
+    border-radius: 20px;
+}
+img{height:30vh;
+
+}
+
+.cardContainer{
+    width: 100vw;
+    height: 80vh;
+    background-color: #804df0;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 15px;
+
+}
+#hr{
+    
+}
+
+body{
+    padding: 0;
+    margin: 0;
+  background-color: hsl(214, 17%, 92%);
+  font-family:Barlow Semi Condensed ;
+  font:13px white;
+    
+}
+.bigdiv{
+    color:white ;
+    font-size:2rem;
+     height: 10vh; 
+    text-align: center;
+    border: 2px solid black;
+}
+.container{
+    padding: 0;
+    margin: 0;
+    display: grid; 
+     grid-template-columns:25vw 25vw 25vw 25vw;
+     column-gap:5px;
+     grid-template-rows:repeat(2,25vw);
+     row-gap:5px;
+     border-radius: 20px;
+     justify-content:center;
+
+     
+    /* grid-template-columns: repeat(3,33.3vw); */
+    /* grid-template-rows:repeat(8,33.3vw); */
+
+}
+
+#dan{
+height:45vh;
+ border-radius:20px;
+ position: relative;
+ grid-column-start: 1;
+ grid-column-end:3 ;
+ background-color: #804df0;
+border-color: #804df0;
+margin: 0;
+top: 0;
+}
+#danpic{
+    border-radius:100px;
+    height:6vh ;
+    margin-left: 0px;
+
+}
+#info{
+    display: flex;
+}
+#jon{
+    height:45vh;
+     border-radius: 20px;
+    background-color:  hsl(217, 19%, 35%);
+    border-color: hsl(217, 19%, 35%) ;
+
+   
+}
+#jonpic{
+  border-radius:100px;
+  height:6vh ;  
+}
+#kira{
+height:99vh;
+ border-radius: 20px;
+ background-color: white;
+ border-color: white;
+ 
+
+}
+#kirapic{
+    border-radius:100px;
+    height:6vh ;
+}
+#jean{
+height:45vh ;
+ border-radius: 20px;
+ background-color: white;
+border-color: white;
+border: 8px solid rgba(0, 0, 0, 0.281);
+
+
+
+} 
+#jeanpic{
+    border-radius:100px;
+    height:6vh ;
+}
+#pat{
+height:45vh ; 
+ border-radius: 20px;
+background-color: hsl(219, 29%, 14%) ;
+border-color: hsl(219, 29%, 14%);
+
+}
+#patpic{
+     border-radius:100px;
+    height:6vh ;
+}
+#one{
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+#four{
+   grid-column-start: 2;
+   grid-column-end:4 ;
+}
+#pat{
+     height:45vh ; 
+    border-radius: 20px;
+    background-color: hsl(219, 29%, 14%) ;
+border-color: hsl(219, 29%, 14%);
+    grid-column: span 2;
+}
+#div1{
+    width: 20vw;
+    height: 30vh;
+    background-color: aqua;
+    position: relative;
+}
+#div2{
+    width: 20vw;
+    height: 30vh;
+    background-color: pink;
+    position: absolute;
+    left: 500px;
+    top: 0;
+}
+#div3{
+    width: 20vw;
+    height: 30vh;
+    background-color: black; 
+}

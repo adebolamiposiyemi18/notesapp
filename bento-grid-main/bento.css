@@ -1,0 +1,185 @@
+*{
+box-sizing:border-box
+}
+
+body{
+    padding:90px;
+    margin: 0 auto;
+    background-color:#f5f5f5;
+    font-family: "DM Sans", sans-serif;
+}
+
+.head{
+    display: grid;
+    grid-template-columns: 20vw 20vw 30vw 30vw;
+    gap: 10px;
+
+    
+    
+}
+
+.head div{
+    border-radius: 5px;
+    height: 20vh;
+}
+
+#two{
+    background-color: hsl(256, 67%, 59%);
+    width: 40vw;
+    height: 40vh;
+ grid-column-start: 2;
+ grid-column-end:4 ;
+ align-items: center;
+}
+
+#two p{
+text-align: center;
+font-size: 45px;
+line-height: 1;
+color: white;
+}
+ #two img{
+position: relative;
+right: -170px;
+top: -30px;
+ }
+#four{
+    padding: 30px;
+    background-color: hsl(254, 88%, 90%);
+    position: relative;
+    left: -120px;
+    width: 20vw;
+    height: 85.6vh;
+    grid-row-start:1;
+    grid-row-end: 3;
+    grid-column-start: 4;
+    grid-column-end:5 ;
+}
+#four p{
+    font-weight: 500;
+    font-size:30px;
+    line-height: 0.8;
+}
+.op{
+    line-height: 0.4;
+}
+
+#fourimg{
+     height:250px;
+    clip-path: inset( 0% 20% 0% 0% ) ;
+}
+
+#five{
+    padding: 30px;
+background-color: hsl(39, 100%, 71%);
+ position: relative;
+bottom: -20px;
+grid-row-start: 2;
+grid-row-end: 4;
+height: 66vh;
+}
+
+#five p{
+font-weight:500;
+font-size: 30px;
+line-height: 0.9;
+
+}
+#one{
+background-color:hsl(31, 66%, 93%);
+height:60vh;
+padding: 35px;
+}
+
+#one p{
+line-height: 1;
+font-size: 2rem;
+
+}
+
+#six{
+    padding: 30px;
+background-color: white;
+width: 20vw;
+height:40vh;
+position: relative;
+top: -95px;
+}
+
+#six p{
+    font-weight:500;
+font-size:27px;
+line-height: 0.7;
+}
+#siximg{
+width:210px;
+}
+
+#seven{
+padding: 0 30px;
+background-color: hsl(39, 100%, 71%);
+width: 20vw;
+height:40vh;
+position: relative;
+top: -95px;
+}
+
+#seven p{
+font-weight: 500;    
+ line-height: 0.9;
+font-size: 25px;
+}
+
+#seven img{
+ align-items: center;
+ height: 94px;
+ width: 200px; 
+ 
+}
+
+#ten{
+background-color: white;
+position: relative;
+top: -70px;
+height: 40vh;
+padding: 10px;
+}
+
+#ten p{
+font-size: 50px;
+margin-top: -5px;
+font-weight: 500;
+}
+
+#ten span{
+    font-size: 15px;
+    position: relative;
+    top: -30px;
+}
+#ten img{
+position: relative;
+top:-50px;
+
+}
+#eleven{
+justify-content: space-evenly;
+display: flex;
+padding: 20px;
+
+position: relative;
+top: -70px;
+width: 41.7vw;
+ height: 40vh;
+ background-color: hsl(256, 67%, 59%);
+}
+#eleven p{
+font-size: 35px;
+line-height: 0.8;
+color: white;
+}
+
+#eleven img{
+height: 200px;
+width: 210px;
+
+}

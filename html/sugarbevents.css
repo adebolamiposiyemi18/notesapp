@@ -1,0 +1,126 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.header{
+border: 1px solid white;
+display: flex;
+padding: 15px;
+justify-content: space-between;
+margin-top: 15px;
+align-content: center;
+}
+#logo{
+font-size: 16px;
+font-weight: 600;
+font-family: ;
+}
+
+.num{
+display: flex;
+}
+.pic{
+margin: 90px auto;
+border: 1px solid white;
+width: fit-content;
+padding: 0 20px;
+}
+
+#pict{
+width: 90vw;
+height: 70vh;
+}
+
+#hsec{
+display: none;
+}
+.waw{
+position: relative;
+border: 1px solid white;
+padding: 25px;
+text-align:justify
+}
+.waw p {
+position: relative;
+bottom: 80px;
+}
+.wtext{
+text-align: center;
+}
+#pic{
+border-radius: 20px;
+width: fit-content;
+margin: 0 auto;
+position: relative;
+bottom: 40px;
+}
+
+#services{
+padding:20px 50px ;
+border:1px solid #33031E;
+background:linear-gradient(to right, #F36DB8,#33031E);
+text-align: center;
+}
+#top{
+display: none;
+}
+
+#services p{
+font-size: 2rem;
+font-weight: 600;
+}
+
+#events{
+margin: 0 auto;
+padding: 30px;
+}
+#teams p{
+font-size: 2rem;
+font-weight: 600;
+text-align: center;
+}
+#teams{
+padding: 30px;
+}
+
+#reasons{
+padding: 40px;
+}
+#testi{
+padding: 40px;
+}
+
+
+
+
+
+
+@media screen and (min-width:650px){
+#top{
+display: flex;
+gap: 11px;
+margin-left: 200px;
+}
+#ham{
+display: none;
+}
+.pic{
+display: none;
+}
+#hero{
+height: 50vh;
+}
+.waw{
+display: none;
+}
+#pic{
+display: none;
+}
+#services{
+display: none;
+}
+
+}

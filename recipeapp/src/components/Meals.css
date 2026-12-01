@@ -1,0 +1,93 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.recipePage {
+    background-color: #f5efe3;
+    min-height: 100vh;
+    padding: 30px 5%;
+    color: #3b2417;
+    font-family: Arial, sans-serif;
+}
+
+.backLink {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: #a45b2a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Meal information */
+
+.recipeHeader {
+    display: flex;
+    gap: 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.recipeHeader img {
+    width: 40%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.recipeInfo {
+    flex: 1;
+}
+
+.recipeInfo h1 {
+    font-size: 30px;
+}
+
+.recipeCategory {
+    color: #a45b2a;
+    font-weight: bold;
+}
+
+/* Ingredients and instructions */
+
+.recipeContent {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.ingredients,
+.instructions {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.recipeContent h2 {
+    color: #54351f;
+}
+
+.recipeContent li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .recipeHeader {
+        flex-direction: column;
+    }
+
+    .recipeHeader img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .recipeContent {
+        grid-template-columns: 1fr;
+    }
+}

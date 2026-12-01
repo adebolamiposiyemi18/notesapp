@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+    div{
+    background-color: rgba(0, 0, 0, 0.829);
+    color:  white;
+    box-sizing: border-box;
+    border: 1px solid rgba(239, 0, 203, 0.854);
+    border-radius: 10px;
+    width: 80vh;
+    height:100vh;
+    margin: 0 auto;
+    font-family: sans-serif;
+     }
+     section{
+    border:1px solid transparent;
+    border-radius: 5px;
+    height: 28vh;
+     }
+     aside{
+    display: flex;
+    gap: 30px;
+    justify-content: space-around;
+    padding: 5px;
+     }
+     table td{
+    border: 1px solid rgba(128, 128, 128, 0.692);
+    border-radius:5px;
+    width:20vw;
+    height: 10vh;
+    text-align: center;
+    background-color: rgba(128, 128, 128, 0.219);
+     }
+
+     table td:hover{
+    background-color: black;
+     }
+     table{
+    display: flex;
+    justify-content:space-evenly;
+     }
+     #display{
+    font-size: 5rem;
+    text-align: right;
+    display: flex;
+    align-items: center;
+     }
+    </style>
+</head>
+<body>
+    <div>
+        <section id="display">0</section>
+        <aside id="ms">
+   <span>MC</span> 
+    <span>MR</span>
+    <span>M+</span>
+    <span>M-</span>
+    <span>MS</span>
+    <span>M</span>
+        </aside>
+        <table>
+         <tr>
+        <td onclick="displayoutput('&#x25;')">&#x25;</td>
+        <td onclick="display()">CE</td>
+        <td onclick="display()">C</td>
+        <td onclick="display()">DEL</td>
+         </tr>
+         <tr>
+        <td><sup>1/</sup>x</td>
+        <td onclick="displayoutput(x**2)">x<sup>2</sup></td>
+        <td>&#8730;</td>
+        <td onclick="displayoutput('/')">&#xf7;</td>
+         </tr>
+         <tr>
+        <td onclick="displayoutput(7)">7</td>
+        <td onclick="displayoutput(8)">8</td>
+        <td onclick="displayoutput(9)">9</td>
+        <td onclick="displayoutput('*')">&#xd7;</td>
+         </tr>
+         <tr>
+        <td onclick="displayoutput(4)">4</td>
+        <td onclick="displayoutput(5)">5</td>
+        <td onclick="displayoutput(6)">6</td>
+        <td onclick="displayoutput('-')">-</td>
+         </tr>
+         <tr>
+        <td onclick="displayoutput(1)">1</td>
+        <td onclick="displayoutput(2)">2</td>
+        <td onclick="displayoutput(3)">3</td>
+        <td onclick="displayoutput('+')">+</td>
+         </tr>
+         <tr>
+        <td>+/-</td>
+        <td onclick="displayoutput(0)">0</td>
+        <td>.</td>
+        <td onclick="calculate()">=</td>
+         </tr>
+        </table>
+    </div>
+    <script>
+    function displayoutput(x){
+    document.getElementById("display").innerHTML += x
+        }
+        function calculate(){
+        document.getElementById("display").innerHTML= eval(document.getElementById("display").innerHTML)
+        }
+        function display(){
+        document.getElementById("display").innerHTML = " "
+        }
+
+    
+    </script>
+</body>
+</html>

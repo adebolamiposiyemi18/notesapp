@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <title>Currency Converter</title>
+    <style>
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+.bod{
+background-color: purple;
+font-family:"Outfit", sans-serif ;
+border: 1px solid black;
+border-radius: 5px;
+width: 290px;
+height:240px;
+margin: 0 auto;
+margin-top: 60px;
+text-align: center;
+padding: 10px;
+}
+
+h2{
+text-align: center;
+font-weight: 400;
+}
+label p{
+margin-top: 10px;
+}
+input{
+margin-top: 15px;
+height: 25px;
+font-size: 15px;
+text-align: center;
+}
+
+button{
+margin-top: 20px;
+font-family: "Outfit";
+}
+
+h3{
+font-weight: 500;
+margin-top: 30px;
+}
+    </style>
+</head>
+<body>
+   <div class="bod">
+   <h2>Euros to Naira</h2>
+   <label for="enter"><p>ENTER AMOUNT IN EUROS (&euro;)</p></label>
+   <input type="number" id="amount">
+   <button id="convertButton">CONVERT TO NAIRA (&#x20A6)</button>
+   <h3 id="result">&#x20A6 0.00</h3>
+   </div> 
+
+   <script>
+
+var amount = document.getElementById("amount")
+var convertButton = document.getElementById("convertButton")
+var result = document.getElementById("result")
+var  rate = 1516.6
+  function  convertMoney (){
+
+
+alert("Converting euros to naira")
+var euros = Number(amount.value)
+
+if(amount.value === " " || euros <= 0){
+  result.textContent = "Enter a valid amount"
+}
+else{
+    var naira = euros * rate
+    result.textContent = "₦" + naira
+}
+}
+convertButton.addEventListener("click", convertMoney)
+
+
+   </script>
+</body>
+</html>

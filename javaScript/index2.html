@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!-- <div id="bod"></div> -->
+
+
+<!-- <button onclick="female()">Female</button>
+<div id="show"></div>
+<button onclick="male()">Male</button>
+<div id="show2"></div> -->
+
+<!-- <canvas id="board" width="200">
+
+</canvas> -->
+
+
+<!-- <svg width="300" height="200">
+  <polygon points="100,10 40,198 190,78 10,78 160,198"
+  style="fill:rgb(255, 0, 166);stroke:purple;stroke-width:5;fill-rule:evenodd;" />
+</svg> -->
+<!-- <button id="btn">button</button>
+<p id="message"></p>
+
+<h5 class="message">today is thursday yayy</h5>
+<button id="hide">hide</button>
+<button id="show">show</button>
+
+<div id="box" style="width: 150px; height: 150px; background-color: red;"></div> -->
+
+
+<!-- <input id="search" type="text">
+<button id="submitBtn">submit student</button>
+<div id="result">
+
+</div> -->
+
+<!-- <button onclick="getLocation()">Get Location</button>
+<div id="result2"> -->
+
+<!-- </div> -->
+<!-- <iframe src="https://www.google.com
+/maps/embed?pb=!1m14!1m12!1m3!1d31653.98776349749!2d3.8859053999999995!3d7.382060699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sng!4v1793713433295!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/awzQaJloIl8?si=VRMdwXvdyxjV_cyq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+-->
+ <div style="width: 100px; height: 100px; background-color: deeppink;"
+ draggable="true" ondragstart="dragStart(event)">
+ drag me
+</div>
+
+<div style="width: 300px; height: 200px; background-color: black;"
+ ondragover="allowDrop(event)"
+ondrop="dropItem(event)">
+drop here
+</div> 
+
+
+
+
+ <input id="userInp" type="text">
+ <button id="btn">Enter</button>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+
+//         const prod = async () => {
+//         const response = await fetch("https://fakestoreapi.com/products")
+
+
+//         const data = await response.json()
+//         console.log(data)
+
+
+// for(let i = 0; i < data.length; i++){
+// // console.log(data[i])
+
+// const body = document.getElementById("bod")
+// let newDiv = document.createElement("div")
+// newDiv.style.backgroundColor = "red"
+// newDiv.style.border = "1px solid black"
+// let title = data[i].title
+// let text = document.createTextNode(title)
+// newDiv.appendChild(text)
+// body.appendChild(newDiv)
+
+// body.innerHTML  += `<h3> ${data[i].title}</h3>`
+
+// }
+// }    prod()
+
+let femaleBtn = document.getElementById("femaleBtn")
+let students = [
+{name:"Bolanle",class: "primary 4", sex:"male"},
+{name:"Adaeze",class: "primary 2", sex:"female"},
+{name:"Bolaji",class: "primary 5", sex:"male"},
+{name:"Abigail",class: "primary 1", sex:"female"}
+]
+
+
+
+
+function female(){
+    let femaleStudents = students.filter(female=(students)=>{
+    return students.sex == "female"
+
+
+})
+
+    // let text = "<ul>"
+    // let text2 = "<ul>"
+
+    let cont = document.getElementById("show")
+for(i= 0 ; i < femaleStudents.length ; i++){
+let div = document.createElement("div")
+div.style.backgroundColor = "blue"
+
+
+div.innerHTML = ` <h3>${femaleStudents[i].name}</h3>
+        <p>Class: ${femaleStudents[i].class}</p>`
+
+
+    // let clas = femaleStudents[i].class
+    // let name = femaleStudents[i].name
+//     text2 +=` <li> ${femaleStudents[i].class} </li>`
+//    text +=` <li> ${femaleStudents[i].name} </li>`
+cont.appendChild(div)
+
+}
+// text += "</ul>"
+// text2 += "</ul>"
+
+// document.getElementById("show").innerHTML += text
+// document.getElementById("show").innerHTML += text2
+
+}
+function male(){
+     let maleStudents = students.filter(male=(students)=>{
+    return students.sex == "male"
+
+
+})
+let cont = document.getElementById("show2")
+for(i= 0 ; i < maleStudents.length ; i++){
+let div = document.createElement("div")
+div.style.backgroundColor = "red"
+
+div.innerHTML = `<h3>${maleStudents[i].name}</h3>
+<p>Class: ${maleStudents[i].class}</p>`
+
+cont.appendChild(div)
+}
+}
+
+let num = [10,79,56,9,22,4]
+
+// let ascendNum = num.toSorted((x,y)=>y-x)
+// console.log(ascendNum)
+
+let reversedArray = num.toReversed()
+console.log(reversedArray)
+
+let correctedScore = num.with(3,80)
+console.log(correctedScore)
+
+const score = new Set([10,20,30,40,50])
+score.add("ade")
+score.delete(50)
+console.log(score)
+
+// window.onload = ()=>{
+//     let canvas = document.getElementById("board")
+//     let canvaType = canvas.getContext("2d")
+//     canvaType.beginPath()
+//     canvaType.rect(8,4,90,50)
+//     canvaType.fillStyle = "red"
+//     canvaType.fill()
+
+//     canvaType.moveTo(9,3)
+//     canvaType.lineTo(100,40)
+//     canvaType.lineWidth = 5
+//     canvaType.StrokeStyle = "yellow"
+//     canvaType.stroke()
+// }
+$(document).ready(()=>{
+    $("#btn").click(()=>{
+    $("#message").text("button clicked")
+    })
+})
+
+$("#hide").click(()=>{
+$(".message").hide()
+})
+
+$("#show").click(()=>{
+ $(".message").show()
+
+ $("#box").css({
+backgroundColor:"yellow",
+border:"4px solid orange",
+position:"relative"
+
+ })
+ $("#box").animate({
+left:"300px",
+top:"200px"
+ },1000)
+})
+// localStorage.clear()
+
+    let names = []
+
+// document.getElementById("submitBtn").addEventListener("click",()=>{
+
+//     let thenames = document.getElementById("search")
+//  let list = names.push(thenames)
+// console.log(names)
+
+// localStorage.setItem("students",JSON.stringify(list))
+// let studNames = JSON.parse(localStorage.getItem("students"))
+// localStorage.setItem("name","ade")
+
+// for(i = 0 ; i < names.length ; i++){
+//  document.getElementById("display").innerHTML += (names[i]) + "<br>"
+//  }
+
+
+// })
+
+const getLocation = () => {
+let display = document.getElementById("result2")
+
+ if(navigator.geolocation){
+navigator.geolocation.getCurrentPosition(showPosition,showError)
+ }
+ else{
+    display.innerHTML = "Location not found"
+ }
+}
+function showPosition(position){
+    let display = document.getElementById("result2")
+  let latitude = position.coords.latitude
+  let longitude = position.coords.longitude
+
+  display.innerHTML = "Latitude: " + latitude + "<br>Longitude: " + longitude
+  
+}
+function showError(error){
+    display.innerHTML = "Unable to get location. Error: " + error.message
+}
+
+
+const dragStart = (event) =>{
+event.dataTransfer.setData("text",event.target.id)
+}
+
+const allowDrop = (event) =>{
+event.preventDefault()
+}
+
+const dropItem = (event) => {
+event.preventDefault()
+let id = event.dataTransfer.getData("text")
+let item = document.getElementById(id)
+event.currentTarget.appendChild(item)
+}
+
+
+let userinput = document.getElementById("userInp").value
+let button = document.getElementById("btn")
+
+button.addEventListener("click",()=>{
+console.log(document.getElementById("userInp").value)
+})
+
+let pink = createElement("div")
+div 
+pink.innerHTML = "lol"
+
+
+    </script>
+</body>
+</html>

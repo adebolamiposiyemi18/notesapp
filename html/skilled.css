@@ -1,0 +1,213 @@
+body{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family:  heebo,roboto,arial,sans-serif;
+
+
+}
+
+#sk{
+    color: #464864;
+    font-weight:bold;
+    font-family: sans-serif;
+    font-size: 27px;
+    
+}
+
+#max{
+    font-size: 3rem;
+    font-weight: bold;
+    color: #464864;
+    font-family: sans-serif;
+}
+
+
+#gs{
+   margin-left: 1000px;
+   font-size: small;
+   border: 1px solid #464864;
+  font-family: heebo,roboto,arial,sans-serif;
+   border-radius: 30px;
+   color: white;
+   background-color: #464864;
+   border-width:1vw;
+}
+#preone{
+font-family: heebo,roboto,arial,sans-serif;
+position: relative;
+ color: rgba(0, 0, 0, 0.589);
+bottom:80px;
+font-size: small;
+}
+
+.gscont{
+   border:2px solid #464864;
+  width: fit-content;
+
+}
+ 
+.cont{
+    display: grid;
+    grid-template-columns: 23vw 23vw 23vw;
+    column-gap: 25px;
+    row-gap: 65px;
+    background-color: #f5f8ff;
+}
+
+
+.cards{
+    border-radius: 7px;
+    border: 2px solid black;
+    height: 45vh;
+}
+
+#cardone{
+    border: #f33597;
+ background:linear-gradient(to bottom, #fe6a4e,#f33597);
+}
+ 
+#cardI{
+    font-family: heebo,roboto,arial,sans-serif;
+   font-width:10px ;
+   font-weight: bold;
+    color: white;
+    font-size: 23px;
+    margin-left:30px ;
+    margin-top:60px;
+}
+
+#card{
+    border: white;
+     font-family: heebo,roboto,arial,sans-serif;
+    background-color: white;
+    box-shadow: 0 3px 4px;
+}
+
+#anim{
+    color: #464864 ;
+    font-weight: bolder;
+    font-size: 20px;
+    margin-left: 30px;
+    margin-top:60px ;
+}
+#animtext{
+    color: rgba(0, 0, 0, 0.589);
+    margin-left: 18px;
+    margin-top:20px;
+    font-size: small;
+    font-size: 15px;
+    font-family: heebo,roboto,arial,sans-serif;
+
+}
+
+#gs2{
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom:50px;
+    margin-left: 30px;
+    color: #f33597;
+}
+ 
+
+#des{
+    color: #464864 ;
+    font-weight: bolder;
+    font-size: 20px;
+    margin-left: 30px;
+    margin-top:60px ; 
+}
+#destext{
+    color: rgba(0, 0, 0, 0.589);
+    margin-left: 18px;
+    margin-top:20px;
+    font-size: small;
+    font-size: 15px;
+    font-family: heebo,roboto,arial,sans-serif;
+}
+#gs3{
+     font-size: 15px;
+    font-weight: bold;
+    margin-top:50px;
+    margin-left: 30px;
+    color: #f33597;
+}
+
+#pho{
+     color: #464864 ;
+    font-weight: bolder;
+    font-size: 20px;
+    margin-left: 30px;
+    margin-top:60px ; 
+}
+#photext{
+    color: rgba(0, 0, 0, 0.589);
+    margin-left: 18px;
+    margin-top:20px;
+    font-size: small;
+    font-size: 15px;
+    font-family: heebo,roboto,arial,sans-serif;
+}
+
+#gs4{
+    font-size: 15px;
+    font-weight: bold;
+    margin-top:50px;
+    margin-left: 30px;
+    color: #f33597; 
+}
+
+#cry{
+    color: #464864 ;
+    font-weight: bolder;
+    font-size: 20px;
+    margin-left: 30px;
+    margin-top:60px ;  
+}
+#crytext{
+    color: rgba(0, 0, 0, 0.589);
+    margin-left: 18px;
+    margin-top:20px;
+    font-size: small;
+    font-size: 15px;
+    font-family: heebo,roboto,arial,sans-serif;
+}
+
+#gs5{
+    font-size: 15px;
+    font-weight: bold;
+    margin-top:30px;
+    margin-left: 30px;
+    color: #f33597; 
+}
+
+#bus{
+    color: #464864 ;
+    font-weight: bolder;
+    font-size: 20px;
+    margin-left: 30px;
+    margin-top:60px ;  
+}
+
+#bustext{
+    color: rgba(0, 0, 0, 0.589);
+    margin-left: 18px;
+    margin-top:20px;
+    font-size: small;
+    font-size: 15px;
+    font-family: heebo,roboto,arial,sans-serif;
+}
+#gs6{
+    font-size: 15px;
+    font-weight: bold;
+    margin-top:30px;
+    margin-left: 30px;
+    color: #f33597; 
+}
+.footer{
+    height: 3vh;
+    margin-bottom: 0;
+   margin-top: 100px;
+    background-color: #464864;
+    border: 5px solid #464864   ;
+}

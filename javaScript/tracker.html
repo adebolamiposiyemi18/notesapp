@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ 
+    <style>
+        *,body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+.body{
+padding:30px 20px;
+background-color: rgb(255, 255, 255);
+width: 60vw;
+border: 1px solid red;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+ 
+#income{
+    padding: 0 10px;
+    margin: 10px 0;
+    height: 5vh;
+ 
+}
+ 
+#incomeAmount{
+    font-size: 2rem;
+}
+ 
+.expenseSection{
+    /* background-color: blue; */
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+ 
+}
+ 
+#submitExpense{
+    margin: 0 auto;
+}
+.expenseBox{
+   border:2px solid green;
+    /* font-size: 5rem; */
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+    </style>
+</head>
+<body>
+ 
+<div class="body">
+    <h4 style="text-align: center;">Expense Tracker</h4>
+    <input type="number" id="income" placeholder="Enter income here...">
+    <button id="submitIncome" style="padding: 5px; border-radius: 5px;">Enter</button>
+ 
+    <div id="displayIncome">
+<h3>Income:<span id="incomeAmount">0</span></h3>
+    </div>
+ 
+ 
+ 
+<section class="expenseSection">
+ 
+<input id="expenseDesc" placeholder="add expense description"/>
+<input id="expenseAmount" placeholder="add Amount"/>
+<button onclick="handleSubmitExpense()" id="submitExpense">Submit Expense</button>
+</section>
+ 
+<section id ="expenseList">
+ 
+</section>
+</div>
+ 
+ 
+ 
+    <script>
+function handleIncomeSubmit(){
+ 
+    var income = Number(document.getElementById("income").value)
+ 
+  document.getElementById("incomeAmount").innerHTML = income
+ 
+}
+ 
+ 
+ 
+document.getElementById("submitIncome").addEventListener("click",handleIncomeSubmit)
+ 
+function handleSubmitExpense(){
+    var expense = Number(document.getElementById("expenseAmount").value)
+    var expenseDesc = document.getElementById("expenseDesc").value
+    var descNode = document.createTextNode(expenseDesc)
+    console.log(descNode)
+var createLi = document.createElement("div")
+var text = document.createTextNode(expense)
+createLi.appendChild(text)
+document.getElementById("expenseList").classList.add("expenseBox")
+console.log(createLi)
+document.getElementById("expenseList").appendChild(descNode)
+document.getElementById("expenseList").appendChild(createLi)
+}
+    </script>
+   
+</body>
+</html>

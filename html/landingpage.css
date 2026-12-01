@@ -1,0 +1,64 @@
+body{
+background-color:#ebf2f7;
+font-family: sans-serif;
+margin: 0;
+}
+header{
+background-color: #00B53F;
+color : white;
+font-size: 14px;
+display: flex;
+gap: 13px;
+height: 30px;
+top: 0;
+z-index: 1000;
+
+
+
+
+}
+.container{
+border: 15px solid #00B53F;
+border-radius: 15px;
+margin-left: -20px;
+margin-right: -20px;
+margin-top: -10px;
+position: fixed;
+font-family:sans-serif; ;
+left: 0;
+top: 0;
+
+width: 100%;
+
+
+}
+#ji{
+    margin-left: 15px;
+}
+#sell{
+    margin-left: 70%;
+    border: 5px solid #FEA03C;
+    border-radius: 10px;
+    background-color: #FEA03C;
+    font-size: 15px;
+    padding: 5px 20px;
+    font-family: sans-serif;
+    font-weight: 100;
+}
+.mid{
+    height: 300px;
+    top: 30px;
+    background-color: #00B53F;
+    border-radius: 0 0 24px 24px;
+    margin: top 45px;
+    display: flex;
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+}
+.mid h2{
+ color: white;
+ 
+}
+    
+

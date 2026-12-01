@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <title>Scientific Calculator</title>
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    .calc {
+        font-family:  "Outfit", sans-serif;
+        margin: 0 auto;
+        background-color: #8B0000;
+        border: 1px solid black;
+        border-radius: 10px;
+        width: 70vw;
+        height: 90vh;
+        margin-top: 20px;
+    }
+
+    .head {
+        display: flex;
+        justify-content: space-between;
+        padding: 5px 7px;
+        border-bottom: 1px solid white;
+    }
+
+    .innerHead {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #display{
+    padding-top: 15px;
+    height: 15vh;
+    font-size: 35px;
+    text-align: right;
+    }
+
+    .theMs{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    padding: 2px;
+    }
+
+
+    table td{
+    border: 1px solid rgba(128, 128, 128, 0.692);
+    border-radius:5px;
+    width:15vw;
+    height: 8vh;
+    text-align: center;
+    background-color: rgba(128, 128, 128, 0.219);
+    }
+    table td:hover{
+    background-color: rgba(192, 49, 73, 0.584);
+    }
+
+    @media screen and(min-width:600px) {
+    
+    }
+</style>
+
+<body>
+    <div class="calc">
+        <aside class="head">
+            <div class="innerHead">
+                <img width="30px" src="./icons8-menu.svg" alt="menu">
+                <p>Scientific Calculator</p>
+            </div>
+            <img width="40px" height="40px" src="./history.png" alt="history">
+        </aside>
+        <section id="smallDisplay">
+            <section id="display">
+            
+        </section>
+        </section>
+    
+        <div class="theMs">
+            <span>MC</span>
+            <span>MR</span>
+            <span>M+</span>
+            <span>M-</span>
+            <span>MS</span>
+            <span>M</span>
+</div>
+            <table>
+                <tr>
+                    <td onclick="scientific('sin')">sin</td>
+                    <td onclick="scientific('cos')">cos</td>
+                    <td onclick="scientific('tan')">tan</td>
+                    <td onclick="del()" id="de1">C</td>
+                    <td onclick="del()" id="del2"><img width="25px"  src="./delete.png" alt="delete"></td>
+                </tr>
+                <tr>
+                    <td onclick="scientific('sqr')">𝔁<sup>²</sup></td>
+                    <td>¹/𝔁</td>
+                    <td onclick="scientific('pi')">π</td>
+                    <td>exp</td>
+                    <td onclick="displayOutput('%')">%</td>
+                </tr>
+                <tr>
+                    <td onclick="scientific('sqrt')">√</td>
+                    <td>(</td>
+                    <td>)</td>
+                    <td>&#119891;</td>
+                    <td onclick="displayOutput('/')">÷</td>
+                </tr>
+                <tr>
+                    <td>𝔁<sup>𝓎</sup></td>
+                    <td onclick="displayOutput(7)">7</td>
+                    <td onclick="displayOutput(8)">8</td>
+                    <td onclick="displayOutput(9)">9</td>
+                    <td onclick="displayOutput('x')">x</td>
+                </tr>
+                <tr>
+                    <td>10<sup>𝔁</sup></td>
+                    <td onclick="displayOutput(4)">4</td>
+                    <td onclick="displayOutput(5)">5</td>
+                    <td onclick="displayOutput(6)">6</td>
+                    <td onclick="displayOutput('-')">-</td>
+                </tr>
+                <tr>
+                    <td onclick="scientific('log')">log</td>
+                    <td onclick="displayOutput(1)">1</td>
+                    <td onclick="displayOutput(2)">2</td>
+                    <td onclick="displayOutput(3)">3</td>
+                    <td onclick="displayOutput('+')">+</td>
+                </tr>
+                <tr>
+                    <td>ln</td>
+                    <td onclick="displayOutput('-')">±</td>
+                    <td onclick="displayOutput(0)">0</td>
+                    <td onclick="displayOutput('.')">.</td>
+                    <td onclick="calculate()">=</td>
+                </tr>
+            </table>
+    </div>
+    <script>
+function displayOutput(x){
+  var display =  document.getElementById("display").innerHTML += x
+    
+}
+function calculate(){
+    document.getElementById("display").innerHTML = eval(document.getElementById("display").innerHTML)
+}
+
+// var delBtn = document.getElementById("del2").innerHTML
+
+// delBtn.addEventListener("click", function(){
+//     document.getElementById("display").innerHTML = " "
+// })
+
+function del(){
+    document.getElementById("display").innerHTML = " "
+}
+
+// console.log(Math.sin(30*(Math.PI/180)))
+
+var sciOperations = {
+    sin : Math.sin,
+    cos : Math.cos,
+    tan : Math.tan,
+    sqr : Math.pow,
+    pi  : Math.PI,
+    sqrt: Math.sqrt,
+    log : Math.log10,
+    ln  : Math.log,
+
+}
+
+
+function scientific(operation) {
+    var display = document.getElementById("display")
+    var x = Number(display.innerHTML);
+  
+     if(operation=== "pi"){
+     display.innerHTML = Math.PI
+     }
+
+ else if(operation === "sqr") {  
+        display.innerHTML = Math.pow(x, 2);
+    }
+
+    else if
+     (operation === "sin" ||
+        operation === "cos" ||
+        operation === "tan") {
+        x = x * Math.PI / 180;
+    display.innerHTML = sciOperations[operation](x);
+    }
+    
+ else{
+display.innerHTML = sciOperations[operation](x);
+ }   
+ 
+}
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+
+
+#include<stdio.h>
+
+int main () {
+
+for (int i = 0;i <=10;i++){
+    printf("welcome to cpism11\n");
+}
+
+
+
+
+
+
+
+return 0;
+}

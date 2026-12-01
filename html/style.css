@@ -1,0 +1,215 @@
+
+
+/* form{
+    border: 3px solid black;
+    width: 50vw;
+    height: 70vh;
+    margin:50px auto;
+    padding:20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; */
+
+
+#title:hover{
+font-size: 14px;
+}
+
+#inpContainer{
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    /* border:none; */
+    /* border-bottom: 2px solid red; */
+    height: 20px;
+}
+/* 
+input:focus{
+    border: none;
+    outline: none;
+    background-color: rgba(250, 235, 215, 0.475);
+} */
+
+#submit_btn{
+height: 4vh;
+    background-color: blue;
+    color: white;
+    outline:none;
+border: none;
+border-radius: 5px;
+
+}
+
+#submit_btn:hover{
+     background-color: rgb(3, 3, 180);
+     height: 5vh;
+}
+
+#opt{
+    width: 20%;
+}
+#ball{
+    width: 20vw;
+    height:20vh
+}
+
+.box{
+    background-color: red;
+    border: 4px solid pink;
+    width: 20vw;
+    height: 20vh;
+    border-radius: 100%;
+    animation-name: theball;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    /* transition-duration: 10s; 
+    transition-property:all ; */
+     position: absolute;
+    /*right: 0; */
+
+
+}
+/* @keyframes theball */
+ /* 0%{
+    left:0;
+}
+25%{
+    rotate:90deg;
+   top: 0;
+   right: 0;
+}
+50%{
+    rotate:115deg;
+  right: 0;
+  bottom: 0;
+}
+75%{
+    rotate: 150deg;
+    left: 0;
+    bottom: 0;
+}
+
+100%{
+   
+} */
+
+/* .box:hover{
+    background-color: aqua;
+    width: 40vw;
+    height:40vh;
+   
+} */
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+form{
+    border:2px solid black;
+    border-radius: 10px;
+    width: 50vw;
+    height: 90vh;
+    margin:50px auto;
+    padding:20px;
+    /* display: flex;
+    flex-direction: column;*/
+    justify-content: space-between;
+}
+/* #fname{
+   margin-bottom: 450px;
+   display: flex;
+   flex-direction:column;
+   gap: 5px;
+   justify-content: space-between;
+    
+}
+#lname{
+   margin-bottom: 450px;
+   display: flex;
+   flex-direction:column;
+   gap: 5px;
+   justify-content: space-between; 
+
+}
+#nameone{
+   width: 21vw;
+   height: 5vh;
+    border-radius: 5px;
+    border: 2px solid rgba(0, 0, 0, 0.11);
+   
+} */
+ 
+.name{
+    display: flex;
+    gap: 16px;
+}
+#aname{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+#nameone,#nametwo{
+    border-radius: 5px;
+    border: 2px solid rgba(0, 0, 0, 0.116);
+    
+    height:6vh;
+}
+.mail{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+#add{
+    border-radius: 5px;
+    height: 7vh;
+    border: 2px solid rgba(0, 0, 0, 0.116);
+}
+.qt{
+    margin-top: 15px;
+ display: flex;
+ gap: 17px;
+ 
+}
+ 
+   
+ 
+#ge{
+    width:24vw;
+  height:6vh ;
+  border-radius:5px;
+  border: 2px solid rgba(0, 0, 0, 0.116);
+ 
+  
+}
+
+
+#message{
+    display: flex;
+   flex-direction: column;
+   margin-top: 30px;
+   
+}
+.mg{
+     border-radius:5px;
+  border: 2px solid rgba(0, 0, 0, 0.116);
+    height: 10vh;
+
+}
+.cb{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#sub{
+
+height: 7vh;
+width: 50vw;
+outline: none;
+background-color:  hsl(169, 82%, 27%);
+border-radius: 5px;
+
+}

@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alata&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap"
+        rel="stylesheet">
+    <title>Temu</title>
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "DM Sans", sans-serif;
+    }
+
+    .title {
+        position: relative;
+        border: 1px solid rgba(0, 0, 0, 0.288);
+        padding: 20px;
+        height: 315px;
+        /* grid-template-columns:20vw 20vw 20vw 20vw 20vw                                                                                                   ; */
+    }
+
+    #body {
+        margin-top: 20px;
+        display: grid;
+        grid-template-columns: repeat(3, 24vw);
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .img {
+        width: 160px;
+        height: 160px
+    }
+
+    #header {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        border: 1px solid black;
+        padding: 10px;
+        top: 0;
+        height: 65px;
+        border-top-left-radius: 10px;
+        background-color: black;
+        justify-content: space-around;
+    }
+
+    #header2 {
+        border: 1px solid black;
+        background-color: #B03715;
+        height: 70px;
+        padding: 20px;
+        display: flex;
+        text-align: center;
+        color: white;
+        font-size: 12px;
+        font-weight: 600;
+        align-items: center;
+        gap: 8px;
+        justify-content:space-between;
+        
+    }
+    #header2 p{
+    margin-top: 5px;
+
+    }
+
+    #hero {
+        padding: 40px;
+    }
+
+    #hero1 {
+        border: 1px solid #0B8000;
+        background-color: #0B8000;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+        padding: 20px 10px;
+        height: 40px;
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        color: white;
+        justify-content: space-between;
+    }
+
+    #hero2 {
+        border: 1px solid #0B8000;
+        height: 40px;
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+    }
+
+    .details {
+        position: absolute;
+        bottom: 50px;
+        left: 50px;
+        z-index: 10;
+        /* bottom: 50px;
+        left: 50px;*/
+        border: 1px solid black; 
+        font-size: small;
+        width: 200px;
+        background-color: rgba(128, 128, 128, 0.333);
+    }
+
+    .productFrame {
+        display: flex;
+        align-items: center;
+        height: 500px;
+        padding: 25px;
+        margin: 20px auto;
+        border: 1px solid gray;
+        border-radius: 10px;
+        background: white;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 700px;
+        overflow-y: auto;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+    }
+
+
+    .oldPrice{
+        text-decoration: line-through;
+        color: gray;
+        font-size: 20px;
+        margin-top: 15px;
+    }
+    .newPrice{
+        font-size: medium;
+        text-decoration: none;
+        border: 1px solid red;
+        background-color: red;
+        color: white;
+        padding: 3px;
+        width: fit-content;
+        border-radius: 10px; 
+
+    }
+    #prices{
+        text-decoration: none;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    }
+
+    #bigImg {
+        width: 400px;
+    }
+
+    #closeBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.cDeal{
+    font-family: "Fraunces";
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    font-weight: 500;
+    font-size: 12px;
+
+
+}
+
+#temuLogo{
+/* position: relative;
+bottom: 20px; */
+
+}
+.search{
+position: relative;
+}
+
+#searchInput{
+width: 400px;
+padding: 10px;
+border-radius: 25px;
+border: none;
+}
+#searchImg{
+    border: 1px solid black;
+    border-radius: 100%;
+    background-color: black;
+    padding-bottom: 3px;
+    padding-top: 2px;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+#user,#dollar,#return{
+        filter: invert(1);
+}
+
+#hDiv:hover{
+cursor: pointer;
+border: 1px solid black;
+border-radius: 20px;
+background-color: black;
+width: fit-content;
+padding: 5px;
+}
+#header2 > p:hover{
+cursor: pointer;
+border: 1px solid black;
+border-radius: 20px;
+background-color: black;
+width: fit-content;
+padding: 5px;
+}
+#cart:hover{
+cursor: pointer;
+border: 1px solid black;
+border-radius: 15px;
+background-color: black;
+width:35px;
+padding: 5px;
+}
+
+#seeMore{
+margin-left: 500px;
+margin-top: 30px;
+color: white;
+border: 1px solid #FB8114;
+background-color: #FB8114;
+width: 200px;
+padding: 15px 15px;
+text-align: center;
+border-radius: 25px;
+}
+
+footer{
+height: 500px;
+color: #ACA9A8;
+background-color: #1E1E1E;
+ position: relative;
+ width: 100%;
+ font-size: small;
+margin-top: 30px;
+}
+footer h4{
+color: white;
+font-size: 15px;
+}
+#apple{
+border: 1px solid gray;
+border-radius: 25px;
+width: fit-content;
+display: flex;
+padding: 7px;
+}
+
+#suggestions {
+    text-align: center;
+    display: none;
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    background: white;
+    z-index: 1000;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+#suggestions p {
+    padding: 10px;
+    margin: 0;
+    cursor: pointer;
+    color: black;
+}
+#suggestions p:hover {
+    transform: none;
+    margin-left: 0;
+    text-align: center;
+}
+.delivery{
+display: flex; align-items: center; gap: 5px;
+}
+
+#fSection{
+display: flex; align-items: center; justify-content: space-around;
+}
+
+#gSign{
+display: none;
+}
+#head1{
+display: flex;
+align-items: center;
+gap: 5px;
+font-weight: 700;
+}
+#head3{
+display: flex;
+align-items: center;
+gap: 5px;
+font-weight: 700;
+}
+
+#scrollCont{
+    height: 55px;
+    overflow: hidden;
+}
+
+
+.scrollItems {
+font-weight: 700;
+height: 55px;
+}
+#head2 aside{
+height: 55px;
+display: flex;
+align-items: center;
+}
+
+#head2{
+    animation: scroll 15s infinite;
+}
+
+.scrollText {
+    height: 30px;
+    line-height: 30px;
+    margin: 0;
+}
+
+@keyframes scroll {
+    0%, 30% {
+        transform: translateY(0);
+    }
+
+    33%, 63% {
+        transform: translateY(-55px);
+    }
+
+    66%, 96% {
+        transform: translateY(-110px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+#suggestions p:hover {
+    background: #eee;
+}
+    @media screen and (max-width:700px) {
+        #body {
+            grid-template-columns: 40vw 40vw;
+            margin-left: 70px;
+        }
+
+        #header2{
+    height: 140px;
+    width:700px;
+    gap: 5px;
+    flex-wrap: wrap;
+    
+    }
+    #support,#eng,.delivery{
+    display: none;
+    }
+    #header{
+    width: 700px;
+    }
+
+    .delivery{
+    display: none;
+    }
+    footer{
+    width: 700px;
+    height: 700px;
+    padding-left: 25px;
+    }
+    #seeMore{
+  margin-right: 200px;
+    }
+
+    #line{
+    display: none;
+    }
+    #gSign{
+    display: inline;
+    }
+
+    #hero1,#hero2{
+    width: 600px;
+    margin-left: 10px;
+    }
+
+
+    #fSection{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    }
+
+    #head1,#scrollCont,#sLine{
+    display: none;
+    }
+    #head3{
+    text-align: center;
+    }
+    }
+
+
+
+    @media screen and (min-width:900px) {
+        #img {
+            width: fit-content;
+            height: 170px;
+        }
+
+        /* .title{
+            width: 270px;
+        } */
+
+    }
+</style>
+
+<body>
+    <div id="header">
+    <div id="head1">
+        <img width="25px" src="./icons8-shuttle-bus-16.png" alt="bus">
+        <aside style="display: flex;  flex-direction: column; gap: 3px; color: #ADFFA2; font-size: small;">
+        <p>Free shipping on all orders ></p>
+        <p>Limited time offer</p>
+        </aside>
+    </div>
+     <p id="sLine" style="color: white; font-weight: 100;">|</p>
+     <aside id="scrollCont">
+        <main class="scrollItems">
+            <section id="head2">
+                <aside style="display: flex; align-items: center; gap: 5px;">
+<img width="25px" height="25px" src="./icons8-shuttle-bus-16.png" alt="bus">
+            <div style="margin: 0;display:  flex;  flex-direction: column; gap: 3px; color:#FAF2A4; font-size: small;">
+                <p>Delivery guarantee</p>
+                <p>Refund for any issues</p>
+            </div>
+                </aside>
+            <aside style="display: flex; align-items: center; gap: 5px;">
+          <img id="return" width="25px" height="25px"  src="./parcel-return.png" alt="">      
+        <div style=" margin: 0; display: flex;  flex-direction: column; gap: 3px; color:#FAF2A4; font-size: small;">
+        <p>Return within 90d</p>
+        <p>From purchase date</p>
+    </div>
+            </aside>
+            <aside style="display: flex; align-items: center; gap: 5px;">
+                <img id="dollar" width="25px" height="25px"  src="./investment.png" alt="">
+                <div style=" margin: 0; display: flex;  flex-direction: column; gap: 3px; color:#FAF2A4; font-size: small;">
+                <p>Price adjustment</p>
+                <p>Within 30 days</p>
+                </div>
+            </aside>
+        </section>
+        </main>
+     </aside>
+      <p id="sLine" style="color: white; font-weight: 100;">|</p>
+<div id="head3">
+        <img id="return" width="25px" src="./iphone.png" alt="phone">
+        <aside style="display: flex;  flex-direction: column; gap: 3px; color:#FAF2A4; font-size: small;">
+        <p>Get the Temu App</p>
+        </aside>
+    </div>
+
+    </div>
+
+    <div id="header2">
+ <aside id="temuLogo">
+    <img width="90px" src="./TEMU_logo_PNG1.png" alt="temu logo">
+ </aside>
+<div id="hDiv" style="display: flex; align-items: center; gap: 2px;">
+    <img width="20px" height="20px"  src="./thumbs up.jpg" alt="thumbs up">
+ <p>Best-Selling Items</p>
+</div>
+ <div  id="hDiv" style="display: flex; align-items: center;">
+    <img width="25px" height="25px" style="margin-left:4px;"   src="./icons8-rating-48.png" alt="5 star based">
+ <p>5-Star Rated</p>
+ </div>
+ <p>New In</p>
+ <p>Categories</p>
+ <aside class="search">
+    <input id="searchInput" type="search" name="" placeholder="perfume" id="search">
+    <img id="searchImg" width="30px" height="30px" src="./icons8-search-48.png" alt="search icon">
+        <div id="suggestions"></div>
+        <div id="productCont"></div>
+ </aside>
+ <div  id="hDiv" style="display: flex; align-items: center; gap: 4px;">
+    <img id="user" width="25px" height="25px"  src="./user.png" alt="user icon">
+ <p>Orders& <br>Account</p>
+ </div>
+ <div  id="hDiv" style="display: flex; align-items: center; gap: 4px;">
+<img style="margin-left: 8px;" width="35px" height="35px" src="./White headset smiley icon.png" alt="support icon">
+ <p id="support">Support</p>
+ </div>
+ <div  id="hDiv" style="display: flex; align-items: center; gap: 5px;">
+  <img width="30px" height="30px" src="./round-nigeria-flag-emblem-design-element_777312-665.jpg" alt="nigerian flag">
+  <p id="eng">English</p>
+ </div>
+<img id="cart" width="30px" height="30px" src="./icons8-shopping-cart-48.png" alt="">
+    </div>
+
+
+    <aside id="hero">
+        <div id="hero1">
+    <section style="display: flex; align-items: center; gap: 4px;">
+        <img height="20px" width="20px" src="./icons8-shield-50.png" alt="shield">
+        <p>Why choose Temu?</p>
+    </section>
+    <section style="display: flex; align-items: center; gap: 25px;">
+        <div style="display: flex; align-items: center; gap: 5px;">
+    <img src="./icons8-lock-24.png" alt="lock icon">
+    <p>Secure privacy</p>
+    <p style="margin-left: 8px;">|</p>
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px; ">
+        <img width="30px" height="30px"  src="./icons8-credit-card-48.png" alt="credit card">
+        <p>Safe payments</p>
+        <p id="line" style="margin-left: 5px;">|</p>
+         <p id="gSign">></p>
+        </div>
+        <div class="delivery">
+        <img src="./icons8-bus-32.png" alt="bus">
+        <p>Delivery guarantee</p>
+        <p>></p>
+        </div>
+    </section>
+        </div>
+        <div id="hero2">
+
+        </div>
+    </aside>
+    <div id="body">
+
+    </div>
+
+    <div style="display: none;" class="productFrame">
+        <img id="bigImg">
+
+        <section class="productInfo">
+            <button id="closeBtn">&times;</button>
+            <h2 id="productTitle"></h2>
+            <h3 id="productBrand"></h3>
+            <p id="productCategory"></p>
+            <p id="productDescrip"></p>
+            <p id="productRating"></p>
+            <p id="productReview"></p>
+        </section>
+    </div>
+    <aside id="seeMore">See More</aside>
+ <footer>
+    <section id="fSection">
+    <aside style="display: flex; align-items: center; gap: 25px;">
+        <div style="display:flex; flex-direction: column; gap: 10px; margin-top:50px;">
+        <h4>Company info</h4>
+    <p>About Temu</p>
+    <p>Affiliate & Influencer Program: Join to Earn</p>
+    <p>Contact us</p>
+    <p>Careers</p>
+    <p>Press</p>
+    <p>Temu's Tree Planting Program</p>
+    </div>
+    <div style="display:flex; flex-direction: column; gap: 10px;">
+    <h4>Customer service</h4>
+    <p>Return and refund policy</p>
+    <p>Intellectual proprty policy</p>
+    <p>Shiping info</p>
+    <p>Report suspicious activity</p>
+    </div>
+    </aside>
+    <div style="display:flex; flex-direction: column; gap: 10px; margin-top:20px">
+    <h4>Help</h4>
+    <p>Support center & FAQ</p>
+    <p>Safety Center</p>
+    <p>Temu purchase protection</p>
+    <p>Sitemap</p>
+    <p>Partner with Temu</p>
+    </div>
+    <main style="margin-top: 25px;">
+        <h4>Download the Temu App</h4>
+        <div style="color: white; display: flex; gap: 15px; font-size: small;"> 
+    <aside style="display: flex; flex-direction: column; gap: 10px;">
+    <div style="display: flex; align-items: center; gap: 4px;">
+<img width="20px" height="20px" src="./icons8-decrease-50.png" alt="price drop">
+<p>Price-drop alerts</p>
+    </div>
+    <div style="display: flex; align-items: center; gap: 4px;">
+<img width="20px" height="20px" src="./icons8-shield-24.png" alt="shield">
+<p>Faster & more secure c..</p>
+    </div>
+    <div style="display: flex; align-items: center; gap: 4px;">
+<img width="20px" height="20px" src="./icons8-card-50.png" alt="card">
+<p>Exclusive offers</p>
+    </div>
+    <div id="apple">
+    <img width="30px" height="30px"  src="./icons8-apple-inc-50.png" alt="apple icon">
+    <p><small>Download on the</small><br> App Store</p>
+    </div>
+    </aside>
+    <aside style="display: flex; flex-direction: column; gap: 10px;">
+    <div style="display: flex; align-items: center; gap: 4px;">
+<img width="20px" height="20px" src="./icons8-shuttle-bus-16.png" alt="bus">
+<p>Track orders any time</p>
+    </div>
+    <div style="display: flex; align-items: center; gap: 4px;">
+<img width="20px" height="20px" src="./icons8-hourglass-24.png" alt="hourglass">
+<p>Low stock items alerts</p>
+    </div>
+    <div style="display: flex; align-items: center; gap: 4px;">
+<img width="20px" height="20px" src="./icons8-movie-ticket-50.png" alt="coupon">
+<p>Exclusive offers</p>
+    </div>
+<div id="apple">
+    <img width="30px" height="30px"  src="./icons8-playstore-50.png" alt="apple icon">
+    <p><small>Get it on</small><br> Google Store</p>
+    </div>
+    </aside>
+    </main>
+    </div>
+    </section>
+</footer>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="ecommercesite.js"></script>
+</body>
+
+</html>

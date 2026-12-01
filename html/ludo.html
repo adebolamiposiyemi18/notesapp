@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo board</title>
+
+    <style> 
+    section{
+        border: 35px solid rgb(255, 208, 0);
+        width:750px;
+        height: 600px;
+        margin: auto;
+        
+    }
+    .tb{
+        border-left: 15px solid red;
+         border-top: 15px solid blue;
+         border-right: 15px solid red;
+         border-bottom: 15px solid green;
+        width: 100%;
+        height: 100%;
+        border-collapse: collapse;
+        /* table-layout: fixed; */
+
+    }
+    td{
+        border: 1px solid black;
+        width: 5%;
+        height: 5%;
+    
+    }
+
+    #greenhome{
+        border: 13px solid green;
+        border-top: 15px solid green;
+         padding: 0px;
+        overflow: hidden;
+        position: relative;
+        
+    } 
+    #redhome{
+        border: 13px solid red;
+        border-top: 15px solid red;
+        padding: 0px;
+        overflow: hidden;
+        position: relative;
+    } 
+    .yellowhome{
+        border: 13px solid yellow;
+        border-bottom: 15px solid yellow;
+        padding: 0px;
+        overflow: hidden;
+        position: relative;
+    } 
+    .bluehome{
+        border: 13px solid blue;
+        border-bottom: 15px solid blue;
+        padding: 0px;
+        overflow: hidden;
+        position: relative;
+    }
+     
+     
+
+#greenhome-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#redhome-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#yellowhome-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#bluehome-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.center{
+    border-top: 10px solid red;
+    border-bottom: 10px solid yellow;
+    border-left: 10px solid green;
+    border-right: 10px solid blue;
+}
+
+</style>
+</head>
+
+<body>
+  <section class="square">
+    <table class="tb">
+        <tr>
+            <td rowspan="6" colspan="6" id="greenhome">
+                <img id="greenhome-img" src="./catno1.jpg" alt="greenhome">
+            </td> 
+            
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>  -->
+            <td></td>
+            <td></td>
+            <td></td>
+            <td  rowspan="6" colspan="6" id="redhome">
+                 <img id="redhome-img" src="./catno2.avif" alt="redhome">
+            </td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: red;"></td>
+            <td style="background-color: red;"></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: red;"></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: red;"></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: red;"></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: red;"></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <td></td>
+            <td style="background-color: green;"></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td rowspan="3" colspan="3" class="center"></td>
+            <!-- <td></td>
+            <td></td> -->
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td style="background-color: green;"></td>
+            <td style="background-color: green;"></td>
+            <td style="background-color: green;"></td>
+            <td style="background-color: green;"></td>
+            <td style="background-color: green;"></td>
+            <!-- <td></td> -->
+            <!-- <td></td>
+            <td></td> -->
+            <td style="background-color: blue;"></td>
+            <td style="background-color: blue;"></td>
+            <td style="background-color: blue;"></td>
+            <td style="background-color: blue;"></td>
+            <td style="background-color: blue;"></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <!-- <td></td> -->
+            <!-- <td></td>
+            <td></td> -->
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td style="background-color: blue;"></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="6" colspan="6" class="yellowhome">
+            <img  id="yellowhome-img" src="./catno3.jpg" alt="yellowhome">
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: yellow;"></td>
+            <td></td>
+             <td rowspan="6" colspan="6" class="bluehome">
+                <img id="bluehome-img" src="./CATNO4.jpg" alt="bluehome">
+            </td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: yellow;"></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: yellow;"></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+             <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td style="background-color: yellow;"></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td style="background-color: yellow;"></td>
+            <td style="background-color: yellow;"></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+        <tr>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+            <td></td>
+            <td></td>
+            <td></td>
+            <!-- <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td> -->
+        </tr>
+    </table>
+
+  </section>
+
+
+</body>
+</html>
